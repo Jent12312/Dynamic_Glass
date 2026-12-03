@@ -4,10 +4,10 @@
 </p>
 
 <h1 align="center">Dynamic Glass</h1>
+<h1 align="center">Dynamic Island для Windows 10/11 как в iPhone!</h1>
 
-<p align="center">
-  Живой островок в верхней части экрана и набор ежедневных инструментов для Windows 10/11.<br/>
-  Нативный C# / .NET 8 WPF.
+  <br/>
+  Стек: C# / .NET 8 WPF.
 </p>
 
 <p align="center">
