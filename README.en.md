@@ -69,6 +69,31 @@
   </tr>
 </table>
 
+### QR File Transfer
+
+Send files, folders, and links to your phone over Wi-Fi — no cables, no sign-up.
+
+<p align="center">
+  <img src="Assets/qr_share.gif" alt="QR File Transfer" width="80%" style="border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>To phone and back</b><br/>
+      <sub>Scan the QR with your camera — download PC files or send photos from your phone</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Straight from Drag&Drop</b><br/>
+      <sub>Click "To device" on any file, folder, or app</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Via home Wi-Fi</b><br/>
+      <sub>Transfer happens directly on your network — no cloud, accounts, or limits</sub>
+    </td>
+  </tr>
+</table>
+
 ### Widgets, AI assistant, and OCR
 
 - **Unified widget hub** — CPU / RAM / network monitoring on the left and quick launch of tools on the right: timer/stopwatch, notes, weather, translator, currencies, calendar, app mixer, audio devices, disks, and power.
