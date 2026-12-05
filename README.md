@@ -74,7 +74,7 @@
 Отправляйте файлы, папки и ссылки на телефон по Wi-Fi — без проводов и регистрации.
 
 <p align="center">
-  <video src="Assets/qr_share.mp4" controls="controls" style="max-width: 100%; border-radius: 12px; margin: 16px 0;"></video>
+  <img src="Assets/qr_share.gif" alt="Передача файлов по QR" width="80%" style="border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
 </p>
 
 <table>
