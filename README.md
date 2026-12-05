@@ -1,13 +1,12 @@
-[README.md](https://github.com/user-attachments/files/35698824/README.md)
 <p align="center">
   <img src="Assets/DynamicGlassLogo.png" alt="Dynamic Glass" width="108" />
 </p>
 
 <h1 align="center">Dynamic Glass</h1>
-<h1 align="center">Dynamic Island для Windows 10/11 как в iPhone!</h1>
 
-  <br/>
-  Стек: C# / .NET 8 WPF.
+<p align="center">
+  Живой островок в верхней части экрана и набор ежедневных инструментов для Windows 10/11.<br/>
+  Нативный C# / .NET 8 WPF.
 </p>
 
 <p align="center">
@@ -16,6 +15,12 @@
   </a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-1C1C1E?style=flat-square" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/.NET-8.0%20WPF-4A4E5A?style=flat-square" alt=".NET 8 WPF" />
+</p>
+
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/RU-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-DC2626?style=for-the-badge&logoColor=white" alt="Русский" /></a>
+  &nbsp;
+  <a href="README.en.md"><img src="https://img.shields.io/badge/EN-English-6B7280?style=for-the-badge&logoColor=white" alt="English" /></a>
 </p>
 
 <table>
