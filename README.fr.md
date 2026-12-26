@@ -30,17 +30,17 @@
   <a href="https://dynamicglass.jents.online/?lang=en">Démo interactive</a> · <a href="https://dynamicglass.jents.online/?lang=en#download">Télécharger</a> · <a href="https://github.com/Jent12312/Dynamic_Glass/releases#release-Beta_versions">Accès anticipé</a>
 </p>
 
-<p align="center"><sub>Aperçus de l’interface dans la démo interactive</sub></p>
+<p align="center"><sub>Captures de Dynamic Glass 1.5 avec des données de démonstration</sub></p>
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/player.webp" alt="Lecteur et matrice 3D" />
-      <br /><sub>Lecteur et matrice 3D</sub>
+      <a href="docs/assets/native-player.webp"><img src="docs/assets/native-player.webp" alt="Lecteur et spectre audio" width="100%" /></a>
+      <br /><sub>Lecteur et spectre audio</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/favorites.webp" alt="Titres favoris" />
-      <br /><sub>Titres favoris</sub>
+      <a href="docs/assets/native-widgets.webp"><img src="docs/assets/native-widgets.webp" alt="Moniteur système et widgets" width="100%" /></a>
+      <br /><sub>Moniteur système et widgets</sub>
     </td>
   </tr>
 </table>
@@ -58,12 +58,12 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/mini.webp" alt="Lecteur Mini" />
-      <br /><sub>Lecteur Mini</sub>
+      <a href="docs/assets/native-search.webp"><img src="docs/assets/native-search.webp" alt="Recherche et calculatrice" width="100%" /></a>
+      <br /><sub>Recherche et calculatrice</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/widgets.webp" alt="Widgets" />
-      <br /><sub>Widgets</sub>
+      <a href="docs/assets/native-browser.webp"><img src="docs/assets/native-browser.webp" alt="Navigateur intégré" width="100%" /></a>
+      <br /><sub>Navigateur intégré</sub>
     </td>
   </tr>
 </table>
@@ -73,22 +73,10 @@
 - **Drop** — Regroupez fichiers, dossiers et liens. Faites glisser plusieurs éléments à la fois ou créez une archive ZIP temporaire ou permanente.
 - **Presse-papiers** — Épinglez du texte, des images, des liens et des couleurs HEX. L’onglet Événements regroupe les notifications Windows et permet de masquer celles de certaines applications.
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="docs/assets/drop.webp" alt="Drop" />
-      <br /><sub>Drop</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/clip.webp" alt="Presse-papiers" />
-      <br /><sub>Presse-papiers</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/events.webp" alt="Événements" />
-      <br /><sub>Événements</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+      <a href="docs/assets/native-drop.webp"><img src="docs/assets/native-drop.webp" alt="Zone de dépôt Drop" width="690" /></a>
+      <br /><sub>Zone de dépôt Drop</sub>
+</p>
 
 ### Transferts sur le réseau local
 
@@ -101,6 +89,24 @@
 - **Smart OCR** — Reconnaissez le texte d’une zone, d’une image ou d’un PDF avec Windows OCR. Extrayez le contenu des fichiers DOCX, XLSX et PPTX. Copiez les tableaux au format TSV, CSV ou Markdown.
 - **MP4** — Enregistrez l’écran ou une zone en H.264 avec Media Foundation. Le montage et le réglage du volume nécessitent FFmpeg.
 - **AI** — Le service choisi reçoit la requête et les pièces jointes sélectionnées. Gemini, OpenAI, Claude, DeepSeek, Groq, OpenRouter, Ollama et les API compatibles avec OpenAI sont pris en charge.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-recorder.webp"><img src="docs/assets/native-recorder.webp" alt="Enregistrement de l’écran" width="100%" /></a>
+      <br /><sub>Enregistrement de l’écran</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-ocr.webp"><img src="docs/assets/native-ocr.webp" alt="Smart OCR · Texte et tableaux" width="100%" /></a>
+      <br /><sub>Smart OCR · Texte et tableaux</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+      <a href="docs/assets/native-studio.webp"><img src="docs/assets/native-studio.webp" alt="Control Studio · Préréglages du verre et visualisations" width="900" /></a>
+      <br /><sub>Control Studio · Préréglages du verre et visualisations</sub>
+</p>
 
 ---
 

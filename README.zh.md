@@ -30,17 +30,17 @@
   <a href="https://dynamicglass.jents.online/?lang=en">交互预览</a> · <a href="https://dynamicglass.jents.online/?lang=en#download">下载</a> · <a href="https://github.com/Jent12312/Dynamic_Glass/releases#release-Beta_versions">抢先体验</a>
 </p>
 
-<p align="center"><sub>交互演示中的界面预览</sub></p>
+<p align="center"><sub>Dynamic Glass 1.5 界面截图，使用示例数据</sub></p>
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/player.webp" alt="播放器与 3D 点阵" />
-      <br /><sub>播放器与 3D 点阵</sub>
+      <a href="docs/assets/native-player.webp"><img src="docs/assets/native-player.webp" alt="播放器与音频频谱" width="100%" /></a>
+      <br /><sub>播放器与音频频谱</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/favorites.webp" alt="收藏的曲目" />
-      <br /><sub>收藏的曲目</sub>
+      <a href="docs/assets/native-widgets.webp"><img src="docs/assets/native-widgets.webp" alt="系统监控与小组件" width="100%" /></a>
+      <br /><sub>系统监控与小组件</sub>
     </td>
   </tr>
 </table>
@@ -58,12 +58,12 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/mini.webp" alt="Mini 播放器" />
-      <br /><sub>Mini 播放器</sub>
+      <a href="docs/assets/native-search.webp"><img src="docs/assets/native-search.webp" alt="搜索和计算器" width="100%" /></a>
+      <br /><sub>搜索和计算器</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/widgets.webp" alt="小组件" />
-      <br /><sub>小组件</sub>
+      <a href="docs/assets/native-browser.webp"><img src="docs/assets/native-browser.webp" alt="内置浏览器" width="100%" /></a>
+      <br /><sub>内置浏览器</sub>
     </td>
   </tr>
 </table>
@@ -73,22 +73,10 @@
 - **Drop** — 暂存文件、文件夹和链接。一次拖出多个项目，或创建临时或长期保留的 ZIP 压缩包。
 - **剪贴板** — 固定文本、图片、链接和 HEX 颜色值。在“事件”选项卡中查看 Windows 通知，或将指定应用的通知静音。
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="docs/assets/drop.webp" alt="Drop" />
-      <br /><sub>Drop</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/clip.webp" alt="剪贴板" />
-      <br /><sub>剪贴板</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/events.webp" alt="事件" />
-      <br /><sub>事件</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+      <a href="docs/assets/native-drop.webp"><img src="docs/assets/native-drop.webp" alt="Drop 文件暂存区" width="690" /></a>
+      <br /><sub>Drop 文件暂存区</sub>
+</p>
 
 ### 局域网传输
 
@@ -101,6 +89,24 @@
 - **Smart OCR** — 使用 Windows OCR 识别屏幕选区、图片或 PDF 中的文字。提取 DOCX、XLSX 和 PPTX 文件内容，以 TSV、CSV 或 Markdown 格式复制表格。
 - **MP4** — 通过 Media Foundation 将桌面或指定区域录制为 H.264 视频。编辑器使用 FFmpeg 剪辑片段和调整音量。
 - **AI** — 请求和选定的附件将发送至指定的服务。支持 Gemini、OpenAI、Claude、DeepSeek、Groq、OpenRouter、本地 Ollama 和兼容 OpenAI API 的自定义服务。
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-recorder.webp"><img src="docs/assets/native-recorder.webp" alt="屏幕录制" width="100%" /></a>
+      <br /><sub>屏幕录制</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-ocr.webp"><img src="docs/assets/native-ocr.webp" alt="Smart OCR · 文本和表格" width="100%" /></a>
+      <br /><sub>Smart OCR · 文本和表格</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+      <a href="docs/assets/native-studio.webp"><img src="docs/assets/native-studio.webp" alt="Control Studio · 玻璃效果预设与音频可视化" width="900" /></a>
+      <br /><sub>Control Studio · 玻璃效果预设与音频可视化</sub>
+</p>
 
 ---
 

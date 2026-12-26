@@ -30,17 +30,17 @@
   <a href="https://dynamicglass.jents.online/?lang=en">Interaktive Vorschau</a> · <a href="https://dynamicglass.jents.online/?lang=en#download">Download</a> · <a href="https://github.com/Jent12312/Dynamic_Glass/releases#release-Beta_versions">Vorabversionen</a>
 </p>
 
-<p align="center"><sub>Ansichten aus der interaktiven Vorschau</sub></p>
+<p align="center"><sub>Bildschirmfotos von Dynamic Glass 1.5 mit Beispieldaten</sub></p>
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/player.webp" alt="Player mit 3D-Matrix" />
-      <br /><sub>Player mit 3D-Matrix</sub>
+      <a href="docs/assets/native-player.webp"><img src="docs/assets/native-player.webp" alt="Player und Frequenzspektrum" width="100%" /></a>
+      <br /><sub>Player und Frequenzspektrum</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/favorites.webp" alt="Favoriten" />
-      <br /><sub>Favoriten</sub>
+      <a href="docs/assets/native-widgets.webp"><img src="docs/assets/native-widgets.webp" alt="Systemmonitor und Widgets" width="100%" /></a>
+      <br /><sub>Systemmonitor und Widgets</sub>
     </td>
   </tr>
 </table>
@@ -58,12 +58,12 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/mini.webp" alt="Mini-Player" />
-      <br /><sub>Mini-Player</sub>
+      <a href="docs/assets/native-search.webp"><img src="docs/assets/native-search.webp" alt="Suche und Rechner" width="100%" /></a>
+      <br /><sub>Suche und Rechner</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/widgets.webp" alt="Widgets" />
-      <br /><sub>Widgets</sub>
+      <a href="docs/assets/native-browser.webp"><img src="docs/assets/native-browser.webp" alt="Integrierter Browser" width="100%" /></a>
+      <br /><sub>Integrierter Browser</sub>
     </td>
   </tr>
 </table>
@@ -73,22 +73,10 @@
 - **Drop** — Dateien, Ordner und Links sammeln, mehrere Elemente zusammen ziehen oder ein temporäres oder dauerhaftes ZIP-Archiv erstellen.
 - **Zwischenablage** — Text, Bilder, Links und HEX-Farben anheften. Unter Ereignisse lassen sich Windows-Benachrichtigungen lesen und einzelne Apps stummschalten.
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="docs/assets/drop.webp" alt="Drop" />
-      <br /><sub>Drop</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/clip.webp" alt="Zwischenablage" />
-      <br /><sub>Zwischenablage</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/events.webp" alt="Ereignisse" />
-      <br /><sub>Ereignisse</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+      <a href="docs/assets/native-drop.webp"><img src="docs/assets/native-drop.webp" alt="Dateiablage Drop" width="690" /></a>
+      <br /><sub>Dateiablage Drop</sub>
+</p>
 
 ### Dateien im lokalen Netzwerk übertragen
 
@@ -101,6 +89,24 @@
 - **Smart OCR** — Windows OCR erkennt Text in Bildschirmbereichen, Bildern und PDFs. Inhalte aus DOCX, XLSX und PPTX extrahieren und Tabellen als TSV, CSV oder Markdown kopieren.
 - **MP4** — Desktop oder Bildschirmbereich mit Media Foundation in H.264 aufnehmen. Für Schnitt und Lautstärkeänderungen benötigt der Editor FFmpeg.
 - **AI** — Anfragen und ausgewählte Anhänge gehen an den gewählten Dienst. Unterstützt werden Gemini, OpenAI, Claude, DeepSeek, Groq, OpenRouter, Ollama und eigene Endpunkte mit OpenAI-kompatibler API.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-recorder.webp"><img src="docs/assets/native-recorder.webp" alt="Bildschirmaufnahme" width="100%" /></a>
+      <br /><sub>Bildschirmaufnahme</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-ocr.webp"><img src="docs/assets/native-ocr.webp" alt="Smart OCR · Text und Tabellen" width="100%" /></a>
+      <br /><sub>Smart OCR · Text und Tabellen</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+      <a href="docs/assets/native-studio.webp"><img src="docs/assets/native-studio.webp" alt="Control Studio · Glasprofile und Visualisierungen" width="900" /></a>
+      <br /><sub>Control Studio · Glasprofile und Visualisierungen</sub>
+</p>
 
 ---
 

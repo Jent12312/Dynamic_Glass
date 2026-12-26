@@ -30,17 +30,17 @@
   <a href="https://dynamicglass.jents.online/?lang=en">Demonstração interativa</a> · <a href="https://dynamicglass.jents.online/?lang=en#download">Baixar</a> · <a href="https://github.com/Jent12312/Dynamic_Glass/releases#release-Beta_versions">Acesso antecipado</a>
 </p>
 
-<p align="center"><sub>Telas da demonstração interativa</sub></p>
+<p align="center"><sub>Capturas do Dynamic Glass 1.5 com dados de exemplo</sub></p>
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/player.webp" alt="Player e matriz 3D" />
-      <br /><sub>Player e matriz 3D</sub>
+      <a href="docs/assets/native-player.webp"><img src="docs/assets/native-player.webp" alt="Player e espectro de áudio" width="100%" /></a>
+      <br /><sub>Player e espectro de áudio</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/favorites.webp" alt="Faixas favoritas" />
-      <br /><sub>Faixas favoritas</sub>
+      <a href="docs/assets/native-widgets.webp"><img src="docs/assets/native-widgets.webp" alt="Monitor do sistema e widgets" width="100%" /></a>
+      <br /><sub>Monitor do sistema e widgets</sub>
     </td>
   </tr>
 </table>
@@ -58,12 +58,12 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/mini.webp" alt="Player Mini" />
-      <br /><sub>Player Mini</sub>
+      <a href="docs/assets/native-search.webp"><img src="docs/assets/native-search.webp" alt="Pesquisa e calculadora" width="100%" /></a>
+      <br /><sub>Pesquisa e calculadora</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/widgets.webp" alt="Widgets" />
-      <br /><sub>Widgets</sub>
+      <a href="docs/assets/native-browser.webp"><img src="docs/assets/native-browser.webp" alt="Navegador integrado" width="100%" /></a>
+      <br /><sub>Navegador integrado</sub>
     </td>
   </tr>
 </table>
@@ -73,22 +73,10 @@
 - **Drop** — Reúna arquivos, pastas e links. Arraste vários itens de uma vez ou crie um arquivo ZIP temporário ou permanente.
 - **Área de transferência** — Fixe textos, imagens, links e cores HEX. A aba Eventos exibe notificações do Windows e permite silenciar aplicativos específicos.
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="docs/assets/drop.webp" alt="Drop" />
-      <br /><sub>Drop</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/clip.webp" alt="Área de transferência" />
-      <br /><sub>Área de transferência</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/events.webp" alt="Eventos" />
-      <br /><sub>Eventos</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+      <a href="docs/assets/native-drop.webp"><img src="docs/assets/native-drop.webp" alt="Bandeja Drop" width="690" /></a>
+      <br /><sub>Bandeja Drop</sub>
+</p>
 
 ### Transferências na rede local
 
@@ -101,6 +89,24 @@
 - **Smart OCR** — Use o Windows OCR em uma região da tela, imagem ou PDF. Extraia conteúdo de DOCX, XLSX e PPTX. Copie tabelas em TSV, CSV ou Markdown.
 - **MP4** — Grave a tela ou uma região em H.264 com o Media Foundation. O editor usa FFmpeg para cortar trechos e ajustar o volume.
 - **AI** — A solicitação e os anexos selecionados são enviados ao provedor escolhido. Há suporte para Gemini, OpenAI, Claude, DeepSeek, Groq, OpenRouter, Ollama e servidores com API compatível com a OpenAI.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-recorder.webp"><img src="docs/assets/native-recorder.webp" alt="Gravação de tela" width="100%" /></a>
+      <br /><sub>Gravação de tela</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-ocr.webp"><img src="docs/assets/native-ocr.webp" alt="Smart OCR · Texto e tabelas" width="100%" /></a>
+      <br /><sub>Smart OCR · Texto e tabelas</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+      <a href="docs/assets/native-studio.webp"><img src="docs/assets/native-studio.webp" alt="Control Studio · Predefinições de vidro e visualizações" width="900" /></a>
+      <br /><sub>Control Studio · Predefinições de vidro e visualizações</sub>
+</p>
 
 ---
 

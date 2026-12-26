@@ -30,17 +30,17 @@
   <a href="https://dynamicglass.jents.online/?lang=en">操作デモ</a> · <a href="https://dynamicglass.jents.online/?lang=en#download">ダウンロード</a> · <a href="https://github.com/Jent12312/Dynamic_Glass/releases#release-Beta_versions">早期アクセス</a>
 </p>
 
-<p align="center"><sub>操作デモの画面プレビュー</sub></p>
+<p align="center"><sub>サンプルデータを使用した Dynamic Glass 1.5 の画面</sub></p>
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/player.webp" alt="プレーヤーと 3D マトリクス" />
-      <br /><sub>プレーヤーと 3D マトリクス</sub>
+      <a href="docs/assets/native-player.webp"><img src="docs/assets/native-player.webp" alt="プレーヤーとオーディオスペクトル" width="100%" /></a>
+      <br /><sub>プレーヤーとオーディオスペクトル</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/favorites.webp" alt="お気に入りの曲" />
-      <br /><sub>お気に入りの曲</sub>
+      <a href="docs/assets/native-widgets.webp"><img src="docs/assets/native-widgets.webp" alt="システムモニターとウィジェット" width="100%" /></a>
+      <br /><sub>システムモニターとウィジェット</sub>
     </td>
   </tr>
 </table>
@@ -58,12 +58,12 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/mini.webp" alt="Mini プレーヤー" />
-      <br /><sub>Mini プレーヤー</sub>
+      <a href="docs/assets/native-search.webp"><img src="docs/assets/native-search.webp" alt="検索と電卓" width="100%" /></a>
+      <br /><sub>検索と電卓</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/widgets.webp" alt="ウィジェット" />
-      <br /><sub>ウィジェット</sub>
+      <a href="docs/assets/native-browser.webp"><img src="docs/assets/native-browser.webp" alt="内蔵ブラウザー" width="100%" /></a>
+      <br /><sub>内蔵ブラウザー</sub>
     </td>
   </tr>
 </table>
@@ -73,22 +73,10 @@
 - **Drop** — ファイル、フォルダー、リンクを一時保管します。複数の項目をまとめてドラッグしたり、一時保存用または保管用の ZIP を作成したりできます。
 - **クリップボード** — テキスト、画像、リンク、HEX カラーを固定できます。イベントタブでは Windows の通知を確認し、アプリごとに通知をミュートできます。
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="docs/assets/drop.webp" alt="Drop" />
-      <br /><sub>Drop</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/clip.webp" alt="クリップボード" />
-      <br /><sub>クリップボード</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/events.webp" alt="イベント" />
-      <br /><sub>イベント</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+      <a href="docs/assets/native-drop.webp"><img src="docs/assets/native-drop.webp" alt="Drop ファイル置き場" width="690" /></a>
+      <br /><sub>Drop ファイル置き場</sub>
+</p>
 
 ### ローカルネットワークでの転送
 
@@ -101,6 +89,24 @@
 - **Smart OCR** — Windows OCR で選択範囲、画像、PDF の文字を認識します。DOCX、XLSX、PPTX から内容を抽出し、表を TSV、CSV、Markdown 形式でコピーできます。
 - **MP4** — Media Foundation でデスクトップ全体または指定範囲を H.264 で録画します。編集時のカットと音量調整には FFmpeg が必要です。
 - **AI** — 入力内容と選択した添付ファイルを指定先に送信します。Gemini、OpenAI、Claude、DeepSeek、Groq、OpenRouter、ローカルの Ollama、OpenAI 互換 API に対応します。
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-recorder.webp"><img src="docs/assets/native-recorder.webp" alt="画面収録" width="100%" /></a>
+      <br /><sub>画面収録</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-ocr.webp"><img src="docs/assets/native-ocr.webp" alt="Smart OCR · テキストと表" width="100%" /></a>
+      <br /><sub>Smart OCR · テキストと表</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+      <a href="docs/assets/native-studio.webp"><img src="docs/assets/native-studio.webp" alt="Control Studio · ガラスのプリセットと視覚効果" width="900" /></a>
+      <br /><sub>Control Studio · ガラスのプリセットと視覚効果</sub>
+</p>
 
 ---
 

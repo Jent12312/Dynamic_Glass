@@ -30,17 +30,17 @@
   <a href="https://dynamicglass.jents.online/?lang=ru">Интерактивное превью</a> · <a href="https://dynamicglass.jents.online/?lang=ru#download">Скачать</a> · <a href="https://github.com/Jent12312/Dynamic_Glass/releases#release-Beta_versions">Ранний доступ</a>
 </p>
 
-<p align="center"><sub>Превью интерфейса из интерактивного демо</sub></p>
+<p align="center"><sub>Снимки интерфейса Dynamic Glass 1.5 с тестовыми данными</sub></p>
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/player.webp" alt="Плеер и 3D-матрица" />
-      <br /><sub>Плеер и 3D-матрица</sub>
+      <a href="docs/assets/native-player.webp"><img src="docs/assets/native-player.webp" alt="Плеер и спектр" width="100%" /></a>
+      <br /><sub>Плеер и спектр</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/favorites.webp" alt="Избранные треки" />
-      <br /><sub>Избранные треки</sub>
+      <a href="docs/assets/native-widgets.webp"><img src="docs/assets/native-widgets.webp" alt="Мониторинг системы и виджеты" width="100%" /></a>
+      <br /><sub>Мониторинг системы и виджеты</sub>
     </td>
   </tr>
 </table>
@@ -58,12 +58,12 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/mini.webp" alt="Плеер Mini" />
-      <br /><sub>Плеер Mini</sub>
+      <a href="docs/assets/native-search.webp"><img src="docs/assets/native-search.webp" alt="Поиск и калькулятор" width="100%" /></a>
+      <br /><sub>Поиск и калькулятор</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/widgets.webp" alt="Виджеты" />
-      <br /><sub>Виджеты</sub>
+      <a href="docs/assets/native-browser.webp"><img src="docs/assets/native-browser.webp" alt="Встроенный браузер" width="100%" /></a>
+      <br /><sub>Встроенный браузер</sub>
     </td>
   </tr>
 </table>
@@ -73,22 +73,10 @@
 - **Drop** — Соберите на полке файлы, папки и ссылки. Перетащите несколько объектов за один раз или создайте временный либо постоянный ZIP-архив.
 - **Буфер обмена** — Закрепляйте текст, изображения, ссылки и цвета HEX. На вкладке «События» можно просмотреть уведомления Windows и отключить отдельные источники.
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="docs/assets/drop.webp" alt="Drop" />
-      <br /><sub>Drop</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/clip.webp" alt="Буфер обмена" />
-      <br /><sub>Буфер обмена</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/events.webp" alt="События" />
-      <br /><sub>События</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+      <a href="docs/assets/native-drop.webp"><img src="docs/assets/native-drop.webp" alt="Полка Drop" width="690" /></a>
+      <br /><sub>Полка Drop</sub>
+</p>
 
 ### Передача по локальной сети
 
@@ -101,6 +89,24 @@
 - **Smart OCR** — Windows OCR распознаёт текст в выделенной области, на изображениях и страницах PDF. Доступно извлечение данных из DOCX, XLSX и PPTX. Таблицы можно скопировать в TSV, CSV или Markdown.
 - **MP4** — Запись экрана или области в H.264 через Media Foundation. Для обрезки и изменения громкости в редакторе нужен FFmpeg.
 - **AI** — Запрос и выбранные вложения передаются указанному провайдеру. Доступны Gemini, OpenAI, Claude, DeepSeek, Groq, OpenRouter, локальная Ollama и собственный сервер с API, совместимым с OpenAI.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-recorder.webp"><img src="docs/assets/native-recorder.webp" alt="Запись экрана" width="100%" /></a>
+      <br /><sub>Запись экрана</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-ocr.webp"><img src="docs/assets/native-ocr.webp" alt="Smart OCR · Текст и таблицы" width="100%" /></a>
+      <br /><sub>Smart OCR · Текст и таблицы</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+      <a href="docs/assets/native-studio.webp"><img src="docs/assets/native-studio.webp" alt="Control Studio · Пресеты стекла и визуализации" width="900" /></a>
+      <br /><sub>Control Studio · Пресеты стекла и визуализации</sub>
+</p>
 
 ---
 

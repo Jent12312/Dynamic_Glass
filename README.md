@@ -30,17 +30,17 @@
   <a href="https://dynamicglass.jents.online/?lang=en">Interactive preview</a> · <a href="https://dynamicglass.jents.online/?lang=en#download">Download</a> · <a href="https://github.com/Jent12312/Dynamic_Glass/releases#release-Beta_versions">Early access</a>
 </p>
 
-<p align="center"><sub>Interface previews from the interactive demo</sub></p>
+<p align="center"><sub>Screenshots of Dynamic Glass 1.5 with sample data</sub></p>
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/player.webp" alt="Player and 3D matrix" />
-      <br /><sub>Player and 3D matrix</sub>
+      <a href="docs/assets/native-player.webp"><img src="docs/assets/native-player.webp" alt="Player and audio spectrum" width="100%" /></a>
+      <br /><sub>Player and audio spectrum</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/favorites.webp" alt="Favorite tracks" />
-      <br /><sub>Favorite tracks</sub>
+      <a href="docs/assets/native-widgets.webp"><img src="docs/assets/native-widgets.webp" alt="System monitor and widgets" width="100%" /></a>
+      <br /><sub>System monitor and widgets</sub>
     </td>
   </tr>
 </table>
@@ -58,12 +58,12 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/mini.webp" alt="Mini player" />
-      <br /><sub>Mini player</sub>
+      <a href="docs/assets/native-search.webp"><img src="docs/assets/native-search.webp" alt="Search and calculator" width="100%" /></a>
+      <br /><sub>Search and calculator</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/widgets.webp" alt="Widgets" />
-      <br /><sub>Widgets</sub>
+      <a href="docs/assets/native-browser.webp"><img src="docs/assets/native-browser.webp" alt="Built-in browser" width="100%" /></a>
+      <br /><sub>Built-in browser</sub>
     </td>
   </tr>
 </table>
@@ -73,22 +73,10 @@
 - **Drop** — Stage files, folders and links. Drag several items out together or create a temporary or persistent ZIP archive.
 - **Clipboard** — Pin text, images, URLs and HEX colors. The Events tab lists Windows notifications and lets you mute individual apps.
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="docs/assets/drop.webp" alt="Drop" />
-      <br /><sub>Drop</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/clip.webp" alt="Clipboard" />
-      <br /><sub>Clipboard</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/assets/events.webp" alt="Events" />
-      <br /><sub>Events</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+      <a href="docs/assets/native-drop.webp"><img src="docs/assets/native-drop.webp" alt="Drop shelf" width="690" /></a>
+      <br /><sub>Drop shelf</sub>
+</p>
 
 ### Local transfers
 
@@ -101,6 +89,24 @@
 - **Smart OCR** — Use Windows OCR on a selected region, image or scanned PDF. Extract content from DOCX, XLSX and PPTX. Copy tables as TSV, CSV or Markdown.
 - **MP4** — Record the desktop or a region in H.264 with Media Foundation. The editor uses FFmpeg for cutting and volume changes.
 - **AI** — Send a prompt and selected attachments to a configured provider such as Gemini, OpenAI, Claude, DeepSeek, Groq or OpenRouter. Ollama and custom OpenAI-compatible endpoints are supported.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-recorder.webp"><img src="docs/assets/native-recorder.webp" alt="Screen recorder" width="100%" /></a>
+      <br /><sub>Screen recorder</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="docs/assets/native-ocr.webp"><img src="docs/assets/native-ocr.webp" alt="Smart OCR · Text and tables" width="100%" /></a>
+      <br /><sub>Smart OCR · Text and tables</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+      <a href="docs/assets/native-studio.webp"><img src="docs/assets/native-studio.webp" alt="Control Studio · Glass presets and visualizers" width="900" /></a>
+      <br /><sub>Control Studio · Glass presets and visualizers</sub>
+</p>
 
 ---
 
